@@ -17,7 +17,7 @@ brew install dass-blood/tap/stagehand
 
 | Formula | Version | Description | Docs |
 |---|---|---|---|
-| `lookback` | `0.1.0` | Verified compiler bug & advisory database across Blood releases | [Docs](https://dass-blood.github.io/lookback/) |
-| `stopframe` | `0.1.0` | Trap post-mortems, backtraces, and GDB pretty-printers for Blood | [Docs](https://dass-blood.github.io/stopframe/) |
+| `lookback` | `0.1.1` | Verified compiler bug & advisory database across Blood releases | [Docs](https://dass-blood.github.io/lookback/) |
+| `stopframe` | `0.1.1` | Trap post-mortems, backtraces, and GDB pretty-printers for Blood | [Docs](https://dass-blood.github.io/stopframe/) |
 | `apheresis` | `0.1.1` | WIT bindings and WASI 0.2 Component Model toolchain for Blood | [Docs](https://dass-blood.github.io/apheresis/) |
 | `stagehand` | `0.1.0` | Headless semantic UI automation and replay CLI for Blood `pkg/ui` apps | [Docs](https://dass-blood.github.io/stagehand/) |

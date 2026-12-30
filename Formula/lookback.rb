@@ -1,26 +1,26 @@
 class Lookback < Formula
   desc "Verified compiler bug and advisory database across Blood releases"
   homepage "https://dass-blood.github.io/lookback/"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-macos-arm64.tar.gz"
-      sha256 "5ce1b2b66446841e61ac3127be76c2c45a91eca0f6126c994b01307dae9063f0"
+      url "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-macos-arm64.tar.gz"
+      sha256 "010a21fb8acb27a355ec3fdaf4ee52f433420991b22cc65ab7dcdcbc05ea3892"
     else
-      url "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-macos-x86_64.tar.gz"
-      sha256 "b34eaa4162588d96f2c1629894d4bbe01572f5ad224cb38b4bed638298c811af"
+      url "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-macos-x86_64.tar.gz"
+      sha256 "89bf46c15db4be602490e66a03e12d923f17e8f9127a50195dafb97b2537c322"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-linux-arm64.tar.gz"
-      sha256 "a0b8d0ba40b45010fb10001e6345813f6b21699ecf6ef98efb3aab44d695aa83"
+      url "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-linux-arm64.tar.gz"
+      sha256 "68f49a90f2aa5779b1ff88dce3dab3a0711a6ed7b526b14bdea1e025927214c8"
     else
-      url "https://github.com/dass-blood/lookback/releases/download/v0.1.0/lookback-0.1.0-linux-x86_64.tar.gz"
-      sha256 "1139ab1bdf529096c17474cd7d8ad0b88ccae7fc4ed0c3b51167dce30a00aaf7"
+      url "https://github.com/dass-blood/lookback/releases/download/v0.1.1/lookback-0.1.1-linux-x86_64.tar.gz"
+      sha256 "f4e4194bb2dbb9840b2a17c98e97651cae0847174fc134e10f5eb8400ae516e6"
     end
   end
 
